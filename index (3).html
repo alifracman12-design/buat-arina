@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Romance Story</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background: linear-gradient(180deg,#ffb6d9,#ff85b3,#ff5c9f);
+      overflow-x:hidden;
+      color:white;
+    }
+
+    section{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      padding:30px;
+      text-align:center;
+      position:relative;
+    }
+
+    h1{
+      font-size:70px;
+      margin-bottom:20px;
+      text-shadow:0 0 20px rgba(255,255,255,0.5);
+    }
+
+    h2{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    p{
+      max-width:700px;
+      line-height:1.8;
+      font-size:20px;
+    }
+
+    .btn{
+      margin-top:30px;
+      padding:15px 40px;
+      border:none;
+      border-radius:30px;
+      background:white;
+      color:#ff4f8b;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      transform:scale(1.08);
+      background:#ffe3ef;
+    }
+
+    .heart{
+      position:absolute;
+      width:20px;
+      height:20px;
+      background:red;
+      transform:rotate(45deg);
+      animation:float 6s linear infinite;
+      opacity:0.5;
+    }
+
+    .heart::before,
+    .heart::after{
+      content:'';
+      width:20px;
+      height:20px;
+      background:red;
+      border-radius:50%;
+      position:absolute;
+    }
+
+    .heart::before{
+      top:-10px;
+      left:0;
+    }
+
+    .heart::after{
+      left:-10px;
+      top:0;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(100vh) rotate(45deg);
+        opacity:0;
+      }
+      100%{
+        transform:translateY(-100vh) rotate(45deg);
+        opacity:0.7;
+      }
+    }
+
+    form{
+      background:rgba(255,255,255,0.15);
+      padding:30px;
+      border-radius:25px;
+      backdrop-filter:blur(10px);
+      width:90%;
+      max-width:500px;
+    }
+
+    input, textarea{
+      width:100%;
+      padding:15px;
+      margin:10px 0;
+      border:none;
+      border-radius:15px;
+      outline:none;
+      font-size:16px;
+    }
+
+    textarea{
+      height:150px;
+      resize:none;
+    }
+
+    .footer{
+      font-size:14px;
+      opacity:0.8;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOVE EFFECT -->
+  <div class="heart" style="left:10%; animation-delay:0s;"></div>
+  <div class="heart" style="left:30%; animation-delay:2s;"></div>
+  <div class="heart" style="left:50%; animation-delay:4s;"></div>
+  <div class="heart" style="left:70%; animation-delay:1s;"></div>
+  <div class="heart" style="left:90%; animation-delay:3s;"></div>
+
+  <!-- LAYER 1 -->
+  <section>
+    <h1>Buat Arina</h1>
+    <p>
+      Ada seseorang yang ingin menyampaikan cerita yang gak jelas ini...
+    </p>
+
+    <a href="#layer2">
+      <button class="btn">Lanjut</button>
+    </a>
+  </section>
+
+  <!-- LAYER 2 -->
+  <section id="layer2">
+    <h2>Hai Arina 💖</h2>
+
+    <p>
+      Kadang ada rasa yang sulit dijelaskan,
+      tapi selalu mudah dirasakan saat melihatmu.
+     Makasih Rin udah bolehin aku cerita walaupun cerita ini gak jelas
+    </p>
+
+    <a href="#layer3">
+      <button class="btn">Buka Cerita</button>
+    </a>
+  </section>
+
+  <!-- LAYER 3 -->
+  <section id="layer3">
+    <h2> Story 🌸</h2>
+
+    <p>
+      Aku takut Rin kalau aku salah dalam ngetik ini aku blom banyak tahu apa yang kamu suka atau ga suka,
+
+      rin gak tau ya aku mau cerita apa tapi jujur banyak banget yang pengin aku ceritain ke kamu dari kehidupan           aku yang kacau, masa lalu yang kacau , kamu juga kan pernah ngalamin sakit sama aku juga tapi biarin lah itu juga dah berlalu aku juga bersyukur gara" sakit aku jadi suka sama alam, aku selalu bercerita ke alam, 
+Jujur Rin aku follow kamu dulu juga kebetulan malah kayak ga ada niatan buat follow kamu🙂‍↔️ tapi malah jadi gini, yaudah lah namane hidup ya jalanin aja kan kalau emang jodoh pasti juga bakal bertemu ,
+    </p>
+
+    <a href="#layer4">
+      <button class="btn">Masih Ada Lagi</button>
+    </a>
+  </section>
+
+  <!-- LAYER 4 -->
+  <section id="layer4">
+    <h2>For You 💌</h2>
+
+    <p>
+      Kalau suatu saat kamu membaca ini,
+      semoga kamu tahu kalau ada seseorang
+      yang benar-benar tulus memperhatikanmu.
+    </p>
+
+    <a href="#layer5">
+      <button class="btn">Jawab Sekarang</button>
+    </a>
+  </section>
+
+  <!-- LAYER 5 -->
+  <section id="layer5">
+
+    <h2>Balas Pesan Ini 💕</h2>
+
+    <!-- FORM -->
+    <form action="https://formsubmit.co/alifracman@gmail.com" method="POST">
+
+      <!-- Anti Bot -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <!-- Redirect -->
+      <input type="hidden" name="_next" value="https://google.com">
+
+      <!-- Subject Email -->
+      <input type="hidden" name="_subject" value="Ada Balasan Baru Dari Web Romance 💖">
+
+      <input type="text" name="Nama" placeholder="Nama Kamu..." required>
+
+      <textarea name="Pesan"
+      placeholder="Tulis jawaban atau cerita kamu di sini..."
+      required></textarea>
+
+      <button type="submit" class="btn">Kirim Jawaban</button>
+
+    </form>
+
+    <div class="footer">
+      Jawaban akan langsung terkirim ke email 💌
+    </div>
+
+  </section>
+
+</body>
+</html>
